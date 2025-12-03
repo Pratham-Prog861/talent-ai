@@ -1,0 +1,8 @@
+{
+  "name": "TalentAI - AI Interview Platform",
+  "description": "A comprehensive AI-powered interview platform connecting recruiters with top talent through automated video interviews and intelligent insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
